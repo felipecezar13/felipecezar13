@@ -10,7 +10,7 @@
 <a href="https://nakitoex.github.io/Nexo-News/"><img src="./botao-nexus.svg" height="40" alt="NEXUS NEWS"></a>
 
 <a href="https://www.linkedin.com/in/felipemedeirosc/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn"></a>
-<a href="mailto:felipecezar0412@gmail.com"><img src="https://img.shields.io/badge/felipecezar0412%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Enviar e-mail para felipecezar0412@gmail.com"></a>
+<a href="mailto:meu email"><img src="https://img.shields.io/badge/felipecezar0412%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Enviar e-mail para felipecezar0412@gmail.com"></a>
 
 </div>
 

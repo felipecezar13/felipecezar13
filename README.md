@@ -4,13 +4,13 @@
 
 ### Estudante de Engenharia de Software | Desenvolvedor em formação
 
-Gosto de transformar ideias em projetos, explorar novas tecnologias e entender como a programação pode resolver problemas do dia a dia. Estou construindo minha trajetória na área de desenvolvimento por meio dos estudos, da experimentação e, principalmente, da prática.
+Gosto de transformar ideias em projetos, explorar novas tecnologias e entender como a programação pode resolver problemas reais. Estou construindo minha trajetória na área de desenvolvimento por meio dos estudos, da experimentação e da prática.
 
 <a href="https://felipecezar13.github.io/PortfolioHUB/">
-  <img src="https://img.shields.io/badge/🌐_PORTFÓLIO-Visitar-20232A?style=for-the-badge" alt="Visitar meu portfólio">
+  <img src="https://img.shields.io/badge/🌐_MEU_PORTFÓLIO-Acessar-20232A?style=for-the-badge" alt="Meu portfólio">
 </a>
 <a href="https://nakitoex.github.io/Nexo-News/">
-  <img src="https://img.shields.io/badge/📰_NEXO_NEWS-Explorar-2457C5?style=for-the-badge" alt="Explorar o Nexo News">
+  <img src="https://img.shields.io/badge/📰_NEXUS_NEWS-Explorar-8957C5?style=for-the-badge" alt="NEXUS NEWS">
 </a>
 
 </div>
@@ -21,29 +21,17 @@ Gosto de transformar ideias em projetos, explorar novas tecnologias e entender c
 
 Sou estudante do **3º semestre de Engenharia de Software no CEUB** e tenho interesse em diferentes áreas da tecnologia, especialmente desenvolvimento de software e desenvolvimento web.
 
-Acredito que aprender programação vai muito além de conhecer a sintaxe de uma linguagem: envolve compreender problemas, organizar ideias, tomar decisões técnicas e construir soluções que sejam úteis e bem estruturadas. Por isso, procuro aplicar os conteúdos que estudo em projetos próprios, experimentando ferramentas e tecnologias diferentes ao longo do processo.
+Acredito que aprender programação vai muito além de conhecer a sintaxe de uma linguagem: envolve compreender problemas, organizar ideias, tomar decisões técnicas e construir soluções úteis e bem estruturadas. Por isso, procuro aplicar os conteúdos que estudo em projetos próprios, experimentando ferramentas e tecnologias diferentes ao longo do processo.
 
-Atualmente, estou ampliando minha experiência com linguagens como Python, C++ e Rust, além de aprofundar meus conhecimentos em HTML, CSS e JavaScript. Este GitHub funciona como um registro dessa evolução: aqui você encontra projetos, experimentos e aplicações desenvolvidos durante minha jornada.
+Atualmente, estou ampliando minha experiência com Python, C++ e Rust, além de aprofundar meus conhecimentos em HTML, CSS e JavaScript. Este GitHub funciona como um registro dessa evolução: aqui você encontra projetos, experimentos e aplicações desenvolvidos durante minha jornada.
 
 ## ⚙️ Tecnologias e ferramentas
 
-Estas são algumas das tecnologias que venho estudando e utilizando nos meus projetos. Os ícones seguem o mesmo conjunto visual, agora organizados individualmente para facilitar a identificação de cada ferramenta.
-
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python"><br><sub><b>Python</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=cpp" height="42" alt="C++"><br><sub><b>C++</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=rust" height="42" alt="Rust"><br><sub><b>Rust</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML5"><br><sub><b>HTML5</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS3"><br><sub><b>CSS3</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git"><br><sub><b>Git</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub"><br><sub><b>GitHub</b></sub></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="42" alt="Visual Studio Code"><br><sub><b>VS Code</b></sub></td>
-  </tr>
-</table>
+| Linguagens | Desenvolvimento web | Ferramentas |
+|:--:|:--:|:--:|
+| <img src="https://skillicons.dev/icons?i=python,cpp,rust&theme=dark" alt="Python, C++ e Rust"> | <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS e JavaScript"> | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub e VS Code"> |
 
 </div>
 
@@ -57,12 +45,10 @@ Aqui estão alguns projetos que representam meu interesse em construir aplicaç�
 
 ### 🌐 PortfolioHUB
 
-<img src="https://img.shields.io/badge/PORTFÓLIO-181717?style=flat-square&logo=github&logoColor=white" alt="Portfólio">
-<img src="https://img.shields.io/badge/WEB-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Projeto web">
+<img src="https://img.shields.io/badge/PORTFÓLIO-20232A?style=flat-square&logo=github&logoColor=white" alt="Portfólio">
+<img src="https://img.shields.io/badge/WEB-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Web">
 
-Um espaço pessoal desenvolvido para reunir e apresentar meus projetos, habilidades e experiências. A proposta é manter uma vitrine organizada da minha trajetória na tecnologia, permitindo acompanhar minha evolução e conhecer melhor o que venho construindo.
-
-**Objetivo:** apresentar meu trabalho e centralizar meus projetos em um único lugar.
+Meu espaço pessoal para reunir e apresentar projetos, habilidades e experiências. A proposta é manter uma vitrine organizada da minha trajetória na tecnologia, permitindo acompanhar minha evolução e conhecer o que venho construindo.
 
 <a href="https://felipecezar13.github.io/PortfolioHUB/">
   <img src="https://img.shields.io/badge/ACESSAR_PROJETO-20232A?style=for-the-badge&logo=github&logoColor=white" alt="Acessar PortfolioHUB">
@@ -71,18 +57,36 @@ Um espaço pessoal desenvolvido para reunir e apresentar meus projetos, habilida
 </td>
     <td width="50%" valign="top">
 
-### 📰 NEXO NEWS
+<div align="center">
 
-<img src="https://img.shields.io/badge/PROJETO_EDITORIAL-2457C5?style=flat-square&logo=readthedocs&logoColor=white" alt="Projeto editorial">
-<img src="https://img.shields.io/badge/UNIVERSITÁRIO-6C63FF?style=flat-square&logo=googleclassroom&logoColor=white" alt="Projeto universitário">
+<img src="https://img.shields.io/badge/NEXUS_NEWS-111111?style=for-the-badge&logo=readthedocs&logoColor=white" alt="NEXUS NEWS">
+<img src="https://img.shields.io/badge/ZINE_UNIVERSITÁRIO-8957C5?style=flat-square" alt="Zine universitário">
 
-Um zine universitário experimental que reúne notícias e conteúdos organizados por cursos e temas acadêmicos. O projeto busca apresentar informações de maneira visual, acessível e interessante, aproximando o conteúdo universitário de uma experiência de leitura mais dinâmica.
+</div>
 
-**Objetivo:** explorar a apresentação de conteúdo e a organização de informações em uma experiência editorial digital.
+### 📰 NEXUS NEWS
+
+**Zine universitário digital com as notícias do momento, organizadas por curso.**
+
+Um portal que reúne conteúdos de diferentes áreas acadêmicas em uma experiência editorial inspirada na estética de zines: colagens, papel rasgado, contrastes em preto e branco e detalhes em lilás e verde-limão.
+
+A proposta é facilitar a descoberta de informações relevantes para estudantes, organizando notícias por curso e direcionando o leitor às fontes originais.
+
+<div align="center">
 
 <a href="https://nakitoex.github.io/Nexo-News/">
-  <img src="https://img.shields.io/badge/EXPLORAR_PROJETO-2457C5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar Nexo News">
+  <img src="https://img.shields.io/badge/VER_O_SITE-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver o site">
 </a>
+<a href="https://github.com/Nakitoex/Nexo-News">
+  <img src="https://img.shields.io/badge/VER_CÓDIGO-8957C5?style=for-the-badge&logo=github&logoColor=white" alt="Ver código">
+</a>
+
+<img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+<img src="https://img.shields.io/badge/GitHub_Pages-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
+
+</div>
 
 </td>
   </tr>
@@ -95,15 +99,15 @@ Um zine universitário experimental que reúne notícias e conteúdos organizado
 
   ### 🎮 ORBIT — Exploração espacial
 
-  Um jogo de exploração espacial com missões, inventário, evolução de personagem e ranking online. A ideia é desenvolver uma experiência que permita trabalhar lógica de programação, organização de sistemas, progressão e persistência de dados.
+  Um jogo de exploração espacial com missões, inventário, evolução de personagem e ranking online. A ideia é trabalhar lógica de programação, organização de sistemas, progressão e persistência de dados.
 
   ### 🏪 VITRINE — Gestão para pequenos comércios
 
-  Uma aplicação voltada à rotina de pequenos negócios, com funcionalidades para cadastro de produtos, controle de estoque, registro de vendas e gerenciamento de clientes. O objetivo é transformar tarefas administrativas em um fluxo mais simples e organizado.
+  Uma aplicação voltada à rotina de pequenos negócios, com funcionalidades para cadastro de produtos, controle de estoque, registro de vendas e gerenciamento de clientes.
 
   ### 🎓 CAMPUS LAB — Colaboração acadêmica
 
-  Uma plataforma para aproximar estudantes que desejam desenvolver projetos em conjunto. A proposta inclui compartilhamento de ideias, busca por colaboradores e organização de atividades em equipe.
+  Uma plataforma para aproximar estudantes que desejam desenvolver projetos em conjunto, compartilhar ideias, encontrar colaboradores e organizar atividades em equipe.
 
 </details>
 
@@ -128,7 +132,7 @@ Minha prioridade é continuar evoluindo como desenvolvedor, equilibrando a base 
 
 ## 🤝 Vamos conversar?
 
-Gosto de conhecer novas ideias, trocar experiências e aprender com outros desenvolvedores. Se algum projeto chamou sua atenção, se quiser conversar sobre tecnologia ou até propor uma colaboração, fique à vontade para entrar em contato.
+Gosto de conhecer novas ideias, trocar experiências e aprender com outros desenvolvedores. Se algum projeto chamou sua atenção, se quiser conversar sobre tecnologia ou propor uma colaboração, fique à vontade para entrar em contato.
 
 <div align="center">
 

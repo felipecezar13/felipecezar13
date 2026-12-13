@@ -2,15 +2,15 @@
 
 # 👋 Olá, eu sou Felipe Cezar!
 
-**Estudante de Engenharia de Software | Desenvolvedor em formação**
+### Estudante de Engenharia de Software | Desenvolvedor em formação
 
-Transformando ideias em projetos e aprendendo um pouco mais a cada linha de código.
+Gosto de transformar ideias em projetos, explorar novas tecnologias e entender como a programação pode resolver problemas do dia a dia. Estou construindo minha trajetória na área de desenvolvimento por meio dos estudos, da experimentação e, principalmente, da prática.
 
 <a href="https://felipecezar13.github.io/PortfolioHUB/">
-  <img src="https://img.shields.io/badge/🌐_Meu_Portfólio-Acessar-20232A?style=for-the-badge" alt="Meu portfólio">
+  <img src="https://img.shields.io/badge/🌐_PORTFÓLIO-Visitar-20232A?style=for-the-badge" alt="Visitar meu portfólio">
 </a>
 <a href="https://nakitoex.github.io/Nexo-News/">
-  <img src="https://img.shields.io/badge/📰_NEXUS_NEWS-Explorar-2457C5?style=for-the-badge" alt="NEXUS NEWS">
+  <img src="https://img.shields.io/badge/📰_NEXO_NEWS-Explorar-2457C5?style=for-the-badge" alt="Explorar o Nexo News">
 </a>
 
 </div>
@@ -19,91 +19,131 @@ Transformando ideias em projetos e aprendendo um pouco mais a cada linha de cód
 
 ## 🧑‍💻 Sobre mim
 
-Sou estudante do **3º semestre de Engenharia de Software no CEUB**. Gosto de criar projetos, explorar tecnologias e transformar o que estudo em soluções práticas. Atualmente, estou aprofundando meus conhecimentos em desenvolvimento web e programação.
+Sou estudante do **3º semestre de Engenharia de Software no CEUB** e tenho interesse em diferentes áreas da tecnologia, especialmente desenvolvimento de software e desenvolvimento web.
 
-## ⚙️ Tecnologias
+Acredito que aprender programação vai muito além de conhecer a sintaxe de uma linguagem: envolve compreender problemas, organizar ideias, tomar decisões técnicas e construir soluções que sejam úteis e bem estruturadas. Por isso, procuro aplicar os conteúdos que estudo em projetos próprios, experimentando ferramentas e tecnologias diferentes ao longo do processo.
+
+Atualmente, estou ampliando minha experiência com linguagens como Python, C++ e Rust, além de aprofundar meus conhecimentos em HTML, CSS e JavaScript. Este GitHub funciona como um registro dessa evolução: aqui você encontra projetos, experimentos e aplicações desenvolvidos durante minha jornada.
+
+## ⚙️ Tecnologias e ferramentas
+
+Estas são algumas das tecnologias que venho estudando e utilizando nos meus projetos. Os ícones seguem o mesmo conjunto visual, agora organizados individualmente para facilitar a identificação de cada ferramenta.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,rust,html,css,js,git,github,vscode&perline=5" alt="Tecnologias e ferramentas"/>
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python" height="42" alt="Python"><br><sub><b>Python</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=cpp" height="42" alt="C++"><br><sub><b>C++</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=rust" height="42" alt="Rust"><br><sub><b>Rust</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" height="42" alt="HTML5"><br><sub><b>HTML5</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" height="42" alt="CSS3"><br><sub><b>CSS3</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" height="42" alt="JavaScript"><br><sub><b>JavaScript</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" height="42" alt="Git"><br><sub><b>Git</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub"><br><sub><b>GitHub</b></sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode" height="42" alt="Visual Studio Code"><br><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
 </div>
 
-## 🚀 Projetos
+## 🚀 Projetos em destaque
+
+Aqui estão alguns projetos que representam meu interesse em construir aplicações próprias e colocar em prática os conhecimentos adquiridos. Cada projeto tem uma proposta diferente e contribui para meu aprendizado em planejamento, desenvolvimento e apresentação de software.
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">🌐 PortfolioHUB</h3>
-      <p align="center">Meu espaço pessoal para apresentar projetos, habilidades e minha evolução na tecnologia.</p>
-      <p align="center">
-        <a href="https://felipecezar13.github.io/PortfolioHUB/">
-          <img src="https://img.shields.io/badge/Visitar_portfólio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visitar PortfolioHUB">
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">📰 NEXUS NEWS</h3>
-      <p align="center">Zine universitário experimental com notícias organizadas por cursos e temas acadêmicos.</p>
-      <p align="center">
-        <a href="https://nakitoex.github.io/Nexo-News/">
-          <img src="https://img.shields.io/badge/Explorar_projeto-2457C5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar NEXUS NEWS">
-        </a>
-      </p>
-    </td>
+    <td width="50%" valign="top">
+
+### 🌐 PortfolioHUB
+
+<img src="https://img.shields.io/badge/PORTFÓLIO-181717?style=flat-square&logo=github&logoColor=white" alt="Portfólio">
+<img src="https://img.shields.io/badge/WEB-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Projeto web">
+
+Um espaço pessoal desenvolvido para reunir e apresentar meus projetos, habilidades e experiências. A proposta é manter uma vitrine organizada da minha trajetória na tecnologia, permitindo acompanhar minha evolução e conhecer melhor o que venho construindo.
+
+**Objetivo:** apresentar meu trabalho e centralizar meus projetos em um único lugar.
+
+<a href="https://felipecezar13.github.io/PortfolioHUB/">
+  <img src="https://img.shields.io/badge/ACESSAR_PROJETO-20232A?style=for-the-badge&logo=github&logoColor=white" alt="Acessar PortfolioHUB">
+</a>
+
+</td>
+    <td width="50%" valign="top">
+
+### 📰 NEXO NEWS
+
+<img src="https://img.shields.io/badge/PROJETO_EDITORIAL-2457C5?style=flat-square&logo=readthedocs&logoColor=white" alt="Projeto editorial">
+<img src="https://img.shields.io/badge/UNIVERSITÁRIO-6C63FF?style=flat-square&logo=googleclassroom&logoColor=white" alt="Projeto universitário">
+
+Um zine universitário experimental que reúne notícias e conteúdos organizados por cursos e temas acadêmicos. O projeto busca apresentar informações de maneira visual, acessível e interessante, aproximando o conteúdo universitário de uma experiência de leitura mais dinâmica.
+
+**Objetivo:** explorar a apresentação de conteúdo e a organização de informações em uma experiência editorial digital.
+
+<a href="https://nakitoex.github.io/Nexo-News/">
+  <img src="https://img.shields.io/badge/EXPLORAR_PROJETO-2457C5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explorar Nexo News">
+</a>
+
+</td>
   </tr>
 </table>
 
 <details>
-  <summary><strong>💡 Ideias que quero tirar do papel</strong></summary>
+  <summary><strong>💡 Ideias em desenvolvimento — projetos que quero tirar do papel</strong></summary>
 
   <br>
 
-  **🎮 ORBIT — Jogo de exploração espacial**  
-  Um jogo com missões, inventário, evolução de personagem e ranking online. Uma oportunidade de trabalhar lógica, sistemas de jogo e persistência de dados.
+  ### 🎮 ORBIT — Exploração espacial
 
-  **🏪 VITRINE — Gestão para pequenos comércios**  
-  Uma aplicação para controlar produtos, estoque, vendas e clientes, com relatórios que ajudem na rotina de uma loja.
+  Um jogo de exploração espacial com missões, inventário, evolução de personagem e ranking online. A ideia é desenvolver uma experiência que permita trabalhar lógica de programação, organização de sistemas, progressão e persistência de dados.
 
-  **🎓 CAMPUS LAB — Colaboração acadêmica**  
-  Uma plataforma para estudantes compartilharem ideias, encontrarem colegas e organizarem projetos em equipe.
+  ### 🏪 VITRINE — Gestão para pequenos comércios
+
+  Uma aplicação voltada à rotina de pequenos negócios, com funcionalidades para cadastro de produtos, controle de estoque, registro de vendas e gerenciamento de clientes. O objetivo é transformar tarefas administrativas em um fluxo mais simples e organizado.
+
+  ### 🎓 CAMPUS LAB — Colaboração acadêmica
+
+  Uma plataforma para aproximar estudantes que desejam desenvolver projetos em conjunto. A proposta inclui compartilhamento de ideias, busca por colaboradores e organização de atividades em equipe.
 
 </details>
 
 ## 🌍 Idiomas
 
-| Idioma | Conhecimento |
+| Idioma | Nível |
 |:--|:--|
-| 🇧🇷 Português | Nativo |
-| 🇺🇸 Inglês | Em desenvolvimento |
+| 🇧🇷 **Português** | Nativo |
+| 🇺🇸 **Inglês** | Intermediário-avançado (C1) |
 
-## 🎯 Atualmente
+## 🎯 No momento
+
+Minha prioridade é continuar evoluindo como desenvolvedor, equilibrando a base teórica da faculdade com a prática de construir projetos. Tenho buscado ampliar minha familiaridade com diferentes linguagens, melhorar minha organização de código e entender melhor as etapas que fazem parte do desenvolvimento de uma aplicação.
 
 - 📚 Cursando Engenharia de Software no CEUB.
-- 💻 Praticando Python, C++, Rust e desenvolvimento web.
-- 🧩 Desenvolvendo projetos para aprender na prática.
-- 🚀 Buscando evoluir em desenvolvimento full-stack.
+- 💻 Estudando e praticando Python, C++, Rust e tecnologias web.
+- 🧩 Desenvolvendo projetos próprios para transformar conhecimento em experiência.
+- 🔧 Aprimorando minhas práticas com Git, GitHub e ferramentas de desenvolvimento.
+- 🚀 Explorando caminhos para atuar com desenvolvimento de software e aplicações web.
 
-## 📫 Vamos nos conectar?
+---
+
+## 🤝 Vamos conversar?
+
+Gosto de conhecer novas ideias, trocar experiências e aprender com outros desenvolvedores. Se algum projeto chamou sua atenção, se quiser conversar sobre tecnologia ou até propor uma colaboração, fique à vontade para entrar em contato.
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/felipemedeirosc/">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <img src="https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="mailto:felipecezar0412@gmail.com">
-  <img src="https://img.shields.io/badge/E--mail-Enviar_mensagem-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  <img src="https://img.shields.io/badge/E--MAIL-Enviar_mensagem-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
 </a>
 <a href="https://github.com/felipecezar13">
-  <img src="https://img.shields.io/badge/GitHub-Ver_perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/GITHUB-Ver_perfil-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-</div>
+<br><br>
 
----
-
-<div align="center">
-
-*Feito com curiosidade, café e vontade de aprender. ☕*
+**Construindo, aprendendo e evoluindo — um projeto de cada vez.** 💻
 
 </div>

@@ -5,7 +5,6 @@
 ### Estudante de Engenharia de Software | Desenvolvedor em formação
 
 `estudar → construir → testar → melhorar`
-
 <a href="https://felipecezar13.github.io/PortfolioHUB/"><img src="./banner-portfolio.svg" height="60" alt="Meu Portfólio"></a>
 <a href="https://nakitoex.github.io/Nexo-News/"><img src="./botao-nexus.svg" height="46" alt="NEXUS NEWS"></a>
 

@@ -4,26 +4,23 @@
 
 ### Estudante de Engenharia de Software | Desenvolvedor em formação
 
-Gosto de transformar ideias em projetos, explorar novas tecnologias e entender como a programação pode resolver problemas reais. Estou construindo minha trajetória na área de desenvolvimento por meio dos estudos, da experimentação e da prática.
+`estudar → construir → testar → melhorar`
 
-<a href="https://felipecezar13.github.io/PortfolioHUB/">
-  <img src="https://img.shields.io/badge/🌐_MEU_PORTFÓLIO-Acessar-20232A?style=for-the-badge" alt="Meu portfólio">
-</a>
-<a href="https://nakitoex.github.io/Nexo-News/">
-  <img src="https://img.shields.io/badge/📰_NEXUS_NEWS-Explorar-8957C5?style=for-the-badge" alt="NEXUS NEWS">
-</a>
+<a href="https://felipecezar13.github.io/PortfolioHUB/"><img src="./botao-portfolio.svg" height="40" alt="Meu Portfólio"></a>
+<a href="https://nakitoex.github.io/Nexo-News/"><img src="./botao-nexus.svg" height="40" alt="NEXUS NEWS"></a>
+
+<a href="https://www.linkedin.com/in/felipemedeirosc/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn"></a>
+<a href="mailto:felipecezar0412@gmail.com"><img src="https://img.shields.io/badge/felipecezar0412%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="Enviar e-mail para felipecezar0412@gmail.com"></a>
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mim
+## Sobre mim
 
-Sou estudante do **3º semestre de Engenharia de Software no CEUB** e tenho interesse em diferentes áreas da tecnologia, especialmente desenvolvimento de software e desenvolvimento web.
+Curso o **3º semestre de Engenharia de Software no CEUB** e aprendo melhor construindo: pego uma ideia, tiro do papel e vou melhorando. Hoje estudo **Python, C++, Rust e desenvolvimento web**, e este GitHub registra essa evolução.
 
-Acredito que aprender programação vai muito além de conhecer a sintaxe de uma linguagem: envolve compreender problemas, organizar ideias, tomar decisões técnicas e construir soluções úteis e bem estruturadas. Por isso, procuro aplicar os conteúdos que estudo em projetos próprios, experimentando ferramentas e tecnologias diferentes ao longo do processo.
-
-Atualmente, estou ampliando minha experiência com Python, C++ e Rust, além de aprofundar meus conhecimentos em HTML, CSS e JavaScript. Este GitHub funciona como um registro dessa evolução: aqui você encontra projetos, experimentos e aplicações desenvolvidos durante minha jornada.
+---
 
 ## ⚙️ Tecnologias e ferramentas
 

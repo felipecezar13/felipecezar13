@@ -5,11 +5,13 @@
 ### Estudante de Engenharia de Software | Desenvolvedor em formação
 
 `estudar → construir → testar → melhorar`
-<a href="https://felipecezar13.github.io/PortfolioHUB/"><img src="./botao-portfolio.svg" height="46" alt="Meu Portfólio"></a>
+
+<a href="https://felipecezar13.github.io/PortfolioHUB/"><img src="./banner-portfolio.svg" height="60" alt="Meu Portfólio"></a>
 <a href="https://nakitoex.github.io/Nexo-News/"><img src="./botao-nexus.svg" height="46" alt="NEXUS NEWS"></a>
 
 <a href="https://www.linkedin.com/in/felipemedeirosc/"><img src="./botao-linkedin.svg" height="34" alt="LinkedIn"></a>
-<a href="mailto:felipecezar0412@gmail.com"><img src="./botao-email.svg" height="34" alt="felipecezar0412@gmail.com"></a>
+<a href="mailto:felipecezar0412@gmail.com"><img src="./botao-email.svg" height="34" alt="Meu email"></a>
+
 </div>
 
 ---
@@ -30,60 +32,22 @@ Curso o **3º semestre de Engenharia de Software no CEUB** e aprendo melhor cons
 
 </div>
 
-## 🚀 Projetos em destaque
-
-Aqui estão alguns projetos que representam meu interesse em construir aplicações próprias e colocar em prática os conhecimentos adquiridos. Cada projeto tem uma proposta diferente e contribui para meu aprendizado em planejamento, desenvolvimento e apresentação de software.
+## 🚀 Meus projetos
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-
-### 🌐 PortfolioHUB
-
-<img src="https://img.shields.io/badge/PORTFÓLIO-20232A?style=flat-square&logo=github&logoColor=white" alt="Portfólio">
-<img src="https://img.shields.io/badge/WEB-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Web">
-
-Meu espaço pessoal para reunir e apresentar projetos, habilidades e experiências. A proposta é manter uma vitrine organizada da minha trajetória na tecnologia, permitindo acompanhar minha evolução e conhecer o que venho construindo.
-
-<a href="https://felipecezar13.github.io/PortfolioHUB/">
-  <img src="https://img.shields.io/badge/ACESSAR_PROJETO-20232A?style=for-the-badge&logo=github&logoColor=white" alt="Acessar PortfolioHUB">
-</a>
-
-</td>
-    <td width="50%" valign="top">
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/NEXUS_NEWS-111111?style=for-the-badge&logo=readthedocs&logoColor=white" alt="NEXUS NEWS">
-<img src="https://img.shields.io/badge/ZINE_UNIVERSITÁRIO-8957C5?style=flat-square" alt="Zine universitário">
-
-</div>
-
-### 📰 NEXUS NEWS
-
-**Zine universitário digital com as notícias do momento, organizadas por curso.**
-
-Um portal que reúne conteúdos de diferentes áreas acadêmicas em uma experiência editorial inspirada na estética de zines: colagens, papel rasgado, contrastes em preto e branco e detalhes em lilás e verde-limão.
-
-A proposta é facilitar a descoberta de informações relevantes para estudantes, organizando notícias por curso e direcionando o leitor às fontes originais.
-
-<div align="center">
-
-<a href="https://nakitoex.github.io/Nexo-News/">
-  <img src="https://img.shields.io/badge/VER_O_SITE-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver o site">
-</a>
-<a href="https://github.com/Nakitoex/Nexo-News">
-  <img src="https://img.shields.io/badge/VER_CÓDIGO-8957C5?style=for-the-badge&logo=github&logoColor=white" alt="Ver código">
-</a>
-
-<img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-<img src="https://img.shields.io/badge/GitHub_Pages-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
-
-</div>
-
-</td>
+    <td width="50%" valign="top" align="center">
+      <img src="./banner-portfolio.svg" width="100%" alt="PortfolioHUB">
+      <p>Meu site pessoal, onde apresento quem sou, minhas habilidades e os projetos que venho construindo.</p>
+      <a href="https://felipecezar13.github.io/PortfolioHUB/"><img src="./portfolio-site.svg" height="36" alt="Acessar portfólio"></a>
+      <a href="https://github.com/felipecezar13/PortfolioHUB"><img src="./portfolio-codigo.svg" height="36" alt="Código do PortfolioHUB"></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="./banner-nexus.svg" width="100%" alt="NEXUS NEWS, zine universitário">
+      <p>Zine digital que reúne notícias por curso e leva o leitor à fonte original. Feito em dupla.</p>
+      <a href="https://nakitoex.github.io/Nexo-News/"><img src="./nexus-site.svg" height="36" alt="Ver o site do NEXUS NEWS"></a>
+      <a href="https://github.com/Nakitoex/Nexo-News"><img src="./nexus-codigo.svg" height="36" alt="Código do NEXUS NEWS"></a>
+    </td>
   </tr>
 </table>
 
